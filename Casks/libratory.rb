@@ -1,6 +1,6 @@
 cask "libratory" do
-  version "26.1106.1"
-  sha256 "14943fcd7f6e7d88ebce61f29b6d77f9e063eb3379f686a16816f389365e4586"
+  version "26.1208.0"
+  sha256 "a87f02a3d7794d1789d4e92529a7af615e0f17de36dd435743b02cd5bc73217f"
 
   url "https://github.com/subev/libratory/releases/download/v#{version}/Libratory-arm64.zip"
   name "Libratory"
